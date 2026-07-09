@@ -36,7 +36,7 @@ The objectives of this project were to:
 
 | Component | Description |
 |-----------|-------------|
-| Operating System | Windows 10 |
+| Operating System | Windows 11 pro |
 | Domain | Host-Based Security |
 | Firmware | BIOS / UEFI |
 | Disk Utility | Windows Disk Management |
