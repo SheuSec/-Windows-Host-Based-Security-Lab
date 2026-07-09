@@ -1,6 +1,6 @@
 # 🛡️ Windows Host-Based Security Lab
 
-![Windows](https://img.shields.io/badge/Platform-Windows%2010-blue)
+![Windows](https://img.shields.io/badge/Platform-Windows%2011pro-blue)
 ![Cybersecurity](https://img.shields.io/badge/Domain-Host--Based%20Security-green)
 ![Status](https://img.shields.io/badge/Project-Completed-success)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
