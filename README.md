@@ -61,7 +61,7 @@ The objectives of this project were to:
 
 # 📂 Project Contents
 
-## Assignment 1 – BIOS System Setup Utility
+## Project 1 – BIOS System Setup Utility
 
 - Accessing the BIOS Setup Utility
 - Understanding BIOS/UEFI
@@ -71,7 +71,7 @@ The objectives of this project were to:
 
 ---
 
-## Assignment 2 – Windows Disk Management
+## Project 2 – Windows Disk Management
 
 - Opening Disk Management
 - Shrinking the C: drive
@@ -80,7 +80,7 @@ The objectives of this project were to:
 
 ---
 
-## Assignment 3 – User and Group Permissions
+## Project 3 – User and Group Permissions
 
 - Local Users and Groups
 - Managing user accounts
@@ -90,7 +90,7 @@ The objectives of this project were to:
 
 ---
 
-## Assignment 4 – System Inspection Using Speccy
+## Project 4 – System Inspection Using Speccy
 
 - Hardware inspection
 - Storage information
@@ -100,7 +100,7 @@ The objectives of this project were to:
 
 ---
 
-## Assignment 5 – Windows Command Prompt
+## Projectt 5 – Windows Command Prompt
 
 - Opening Command Prompt
 - Executing administrative commands
